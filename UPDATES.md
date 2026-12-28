@@ -44,7 +44,7 @@ In Git Bash, in the source folder `opd-app`. The example publishes 2.2.0.
 
 At the clinic: Settings > Check for updates. The records are backed up, the file is checked, and the new version is used at the next start. "Go back to the version before" undoes it. With "Look for a new version when the app opens" ticked, the Settings button says when there is one.
 
-**Taking a version back:** `gh release delete v2.2.0 --repo Yash-1-IN/opd-app-releases --cleanup-tag --yes`. "Latest" is then the one before. Computers that already have it keep it (the app never goes back by itself), so publish a corrected, higher version.
+**Taking a version back:** `gh release delete v2.2.0 --repo Yash-1-IN/opd-app-releases --cleanup-tag --yes`. "Latest" is then the one before. For some minutes GitHub may still hand out the old description; the app then says that the address could not be reached, and changes nothing. Computers that already have it keep it (the app never goes back by itself), so publish a corrected, higher version.
 
 ## The letterhead
 
